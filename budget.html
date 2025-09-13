@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Budget Tracker - Personal Finance Chatbot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <h1>📊 Budget Tracker</h1>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="chat.html">Chat with AI</a>
+    </div>
+
+    <!-- Budget Section -->
+    <div class="budget-container">
+        <h3>Budget Tracker</h3>
+        <input type="text" id="category" placeholder="Category (e.g. food)" />
+        <input type="number" id="amount" placeholder="Amount" />
+        <button onclick="addTransaction()">Add Transaction</button>
+        <div class="transactions-list" id="transactions-list"></div>
+        <button onclick="generateSummary()">Generate Summary</button>
+        <div class="summary-box" id="summary-box"></div>
+    </div>
+
+    <script src="budget.js"></script>
+</body>
+</html>
